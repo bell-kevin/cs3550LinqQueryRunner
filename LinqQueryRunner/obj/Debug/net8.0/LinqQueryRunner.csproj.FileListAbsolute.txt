@@ -1,0 +1,14 @@
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\bin\Debug\net8.0\LinqQueryRunner.exe
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\bin\Debug\net8.0\LinqQueryRunner.deps.json
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\bin\Debug\net8.0\LinqQueryRunner.runtimeconfig.json
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\bin\Debug\net8.0\LinqQueryRunner.dll
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\bin\Debug\net8.0\LinqQueryRunner.pdb
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.AssemblyInfoInputs.cache
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.AssemblyInfo.cs
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.csproj.CoreCompileInputs.cache
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.dll
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\refint\LinqQueryRunner.dll
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.pdb
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\LinqQueryRunner.genruntimeconfig.cache
+C:\Users\kevinbell4\source\repos\LinqQueryRunner\obj\Debug\net8.0\ref\LinqQueryRunner.dll
