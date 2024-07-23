@@ -1,6 +1,21 @@
 <a name="readme-top"></a>
 
-# 
+![p](https://github.com/bell-kevin/cs3550LinqQueryRunner/blob/main/Capture.PNG)
+
+# Assignment 12: ORM and LINQ (Extra Credit)
+
+This assignment is an extra credit assignment. You can receive 5 extra points maximum for finishing the assignment.
+I highly recommend you to work on the assignment as you will utilize the knowledge in your future classes. 
+
+Look at all the LINQ queries below and try to create a single model that can accommodate all the queries. That will save you some time. Also, for all the LINQ queries, create a single c# project (.NET framework) and single Program.cs file to work with. 
+
+    Write the following LINQ queries.  Write for each and writeline statements to demonstrate the results of the LINQ queries. (75 points)
+        List the contact name of all the customers located in the USA.
+        List the name of all the products whose category is 'Beverages'  ordered by product name ascending.
+        Find the total amount of freight cost for all the orders placed by customer Great Lakes Food Market. 
+        Find total orders serviced by the shipping company Speedy Express.
+        find the product name of all the products whose unit price is higher than the average unit price. (Hint: nullable type can be converted to normal type by using x.Value where x is a nullable type.)
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
